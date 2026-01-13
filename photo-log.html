@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Growth Journey</title>
+    <style>
+        :root {
+            --bg-color: #f9f8f4;
+            --text-color: #2d5a27;
+            --accent-color: #e2725b;
+            --polaroid-bg: #ffffff;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+        }
+
+        .subtitle {
+            font-style: italic;
+            color: #666;
+        }
+
+        /* The Polaroid Grid */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            max-width: 1000px;
+            width: 100%;
+        }
+
+        /* The Polaroid Card */
+        .polaroid {
+            background: var(--polaroid-bg);
+            padding: 15px 15px 30px 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            border: 1px solid #eee;
+            text-align: center;
+        }
+
+        .polaroid:hover {
+            transform: scale(1.03) rotate(1deg);
+            z-index: 10;
+        }
+
+        .polaroid img {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            filter: sepia(10%); /* Slight vintage feel */
+        }
+
+        .caption {
+            margin-top: 20px;
+            font-family: 'Brush Script MT', cursive, sans-serif; /* Mock handwriting */
+            font-size: 1.4rem;
+            color: #444;
+        }
+
+        .week-tag {
+            background: var(--accent-color);
+            color: white;
+            padding: 2px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-family: sans-serif;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            margin-top: 60px;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Momordica charantia</h1>
+        <p class="subtitle">A 6-week growth chronicle of Bitty, my bitter gourd.</p>
+        <p class="subtitle">
+by</p>
+        <p class="subtitle">
+Nakshatra Deepak Uppukunnath (FS2 C)</p>
+    </header>
+
+    <div class="grid-container">
+
+        <div class="polaroid">
+            <span class="week-tag">Week 0</span>
+            <img src="https://www.dropbox.com/scl/fi/0i7idlbjvo95jp7f7ybwe/20260113_200928-2.jpg?rlkey=ireswynprblt9xu6249sfr8y2&st=a2qt3kyw&&raw=1" alt="Plant Week 0">
+            <div class="caption">Preparing the seeds.</div>
+        </div>
+
+        <div class="polaroid">
+            <span class="week-tag">Week 1</span>
+            <img src="https://www.dropbox.com/scl/fi/0mvicfdtg6r665mz7p14o/20251202_201924.jpg?rlkey=s3f587h7bvt234ubloit0i1y0&st=21cghnlm&raw=1" alt="Plant Week 1">
+            <div class="caption">Planting Day!</div>
+        </div>
+
+        
+
+        <div class="polaroid">
+            <span class="week-tag">Week 3</span>
+            <img src="https://www.dropbox.com/scl/fi/v3hf35dbw4e8sov7pzhr2/20260113_193459.jpg?rlkey=doy21wnk1bo6s48l9dx5aei3q&st=wbkwtgmu&raw=1" alt="Plant Week 3">
+            <div class="caption">A sprout appeares!</div>
+        </div>
+
+        <div class="polaroid">
+            <span class="week-tag">Week 4</span>
+            <img src="https://www.dropbox.com/scl/fi/gyoy9kw2sge6sovfz3vrd/20260113_193527.jpg?rlkey=xirwcudftnxx0i5pmwyzv2afp&st=schg4w87&raw=1" alt="Plant Week 4">
+            <div class="caption">Double the leaves!</div>
+        </div>
+
+        <div class="polaroid">
+            <span class="week-tag">Week 6</span>
+            <img src="https://www.dropbox.com/scl/fi/uzagjz2doip5dmw1ggf6v/20260113_194129.jpg?rlkey=palum9jz063gbdqbqz2jebvx5&st=dil4yj08&raw=1" alt="Plant Week 6">
+            <div class="caption">Full and thriving.</div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Plant Growth Log
+    </footer>
+
+</body>
+</html>
